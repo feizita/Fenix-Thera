@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fenix — AI-assisted VR for trauma therapy</title>
+<meta name="claude:search" content="Bilingual (English and Ukrainian) landing page for Fenix, AI-assisted VR software for clinician-led trauma therapy. Ivory and gold design with crimson accents, an interface mock-up, process steps, a dark vision section with a golden phoenix, a roadmap, founder and contact sections. A startup or project website.">
+<meta name="description" content="Fenix is AI-assisted VR software for clinician-led trauma therapy and research. Personalised safe places and graded exposure on Meta Quest.">
+<link rel="icon" href="assets/emblem.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ivory:#fbf8f3; --cream:#f4ede2; --ink:#161616; --muted:#5f5a54;
+    --gold:#b8955a; --gold-soft:#d9c19a; --crimson:#a3192d; --crimson-dark:#861425;
+    --night:#171717; --line:rgba(184,149,90,.45);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{overflow-x:hidden;font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--ivory);line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+  html[lang=en] [lang=uk], html[lang=uk] [lang=en]{display:none!important}
+
+  /* header */
+  header{position:sticky;top:0;z-index:20;background:rgba(251,248,243,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:84px}
+  .brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+  .brand img{width:56px;height:auto}
+  .brand span{font-weight:300;font-size:26px;letter-spacing:.38em;color:var(--ink)}
+  nav{display:flex;align-items:center;gap:34px;font-size:15px}
+  nav .links{display:flex;gap:34px}
+  nav a{text-decoration:none;color:var(--ink);opacity:.85}
+  nav a:hover{opacity:1;color:var(--crimson)}
+  .lang{display:flex;border:1px solid var(--line);border-radius:2px;overflow:hidden}
+  .lang button{background:none;border:0;font:inherit;font-size:13px;letter-spacing:.08em;padding:6px 10px;cursor:pointer;color:var(--muted)}
+  .lang button.on{background:var(--ink);color:#fff}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;min-height:640px;padding-top:56px;padding-bottom:72px;position:relative;z-index:2}
+  .eyebrow{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:500}
+  h1{font-weight:400;font-size:clamp(44px,6.2vw,84px);line-height:1.02;letter-spacing:-.025em;margin:22px 0 26px}
+  .lead{font-size:clamp(18px,1.8vw,23px);font-weight:300;color:#3c3833;max-width:30ch}
+  .actions{display:flex;flex-wrap:wrap;gap:18px;margin:38px 0 34px}
+  .btn{display:inline-flex;align-items:center;gap:14px;padding:17px 30px;font-size:16px;text-decoration:none;border:1px solid var(--gold);transition:.2s}
+  .btn.primary{background:var(--crimson);border-color:var(--crimson);color:#fff}
+  .btn.primary:hover{background:var(--crimson-dark)}
+  .btn.ghost:hover{background:var(--cream)}
+  .meta{display:flex;align-items:center;gap:18px;font-size:14px;color:var(--muted);flex-wrap:wrap}
+  .meta i{display:inline-block;width:36px;height:1px;background:var(--gold)}
+  .meta b{font-weight:400;border-left:1px solid #cfc6b8;padding-left:18px}
+
+  .shot{position:relative}
+  .card{position:relative;background:#fff;border:1px solid #e7ddcf;border-radius:14px;padding:10px;box-shadow:0 30px 60px -30px rgba(60,40,20,.35)}
+  .card img{border-radius:8px;width:100%}
+  .panel{position:absolute;right:-18px;bottom:-70px;width:58%;background:rgba(255,255,255,.96);border:1px solid #e7ddcf;border-radius:12px;padding:14px 16px;box-shadow:0 24px 40px -24px rgba(60,40,20,.4);font-size:12.5px}
+  .panel .row{display:flex;align-items:center;gap:10px;border:1px solid #eee5d8;border-radius:6px;padding:8px}
+  .panel .thumb{width:72px;height:40px;border-radius:4px;background:url(assets/room.jpg) center/cover}
+  .panel small{display:block;color:var(--muted);margin:10px 0 6px}
+  .ctrl{display:flex;gap:8px}
+  .ctrl>span{flex:1;border:1px solid #e7ddcf;border-radius:6px;padding:9px;text-align:center}
+  .ctrl>.safe{flex:1.6;background:var(--crimson);border-color:var(--crimson);color:#fff}
+  .caption{position:absolute;left:0;bottom:-40px;font-size:12px;color:var(--muted)}
+  .deco{position:absolute;inset:0;z-index:1;pointer-events:none}
+
+  /* sections */
+  section{padding:110px 0}
+  .rule{width:52px;height:1px;background:var(--gold);margin-bottom:26px}
+  h2{font-weight:400;font-size:clamp(32px,4vw,52px);line-height:1.1;letter-spacing:-.02em}
+  .cols{display:grid;grid-template-columns:repeat(3,1fr);margin-top:60px}
+  .col{padding:0 40px;border-left:1px solid #ddd3c4}
+  .col:first-child{padding-left:0;border-left:0}
+  .num{width:52px;height:52px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:17px}
+  .col h3{font-weight:400;font-size:24px;margin:26px 0 20px;line-height:1.25}
+  .col h3::after{content:"";display:block;width:52px;height:1px;background:var(--gold);margin-top:20px}
+  .col p{color:var(--muted);font-size:17px;font-weight:300}
+
+  .steps{background:var(--cream)}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px}
+  .step{background:var(--ivory);border:1px solid #e5d9c6;padding:34px 30px}
+  .step .k{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+  .step h3{font-weight:500;font-size:22px;margin:14px 0 12px}
+  .step p{color:var(--muted);font-weight:300}
+  .intro{color:var(--muted);font-size:18px;font-weight:300;max-width:60ch;margin-top:18px}
+
+  .vision{background:var(--night);color:#f3ede4;position:relative;overflow:hidden;padding:120px 0}
+  .vision .wrap{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px}
+  .vision .eyebrow{letter-spacing:.3em}
+  .vision h2{color:#fff;font-size:clamp(34px,4.2vw,56px);margin:22px 0 30px}
+  .vision p{font-weight:300;font-size:18px;color:#d8d0c4;max-width:42ch}
+  .vision .bird{position:relative;margin:-60px -80px -60px 0;-webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent);mask-image:radial-gradient(closest-side,#000 70%,transparent)}
+
+  .road .grid3 .step{background:#fff}
+  .tag{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:5px 10px;border:1px solid var(--gold);color:var(--gold)}
+  .tag.now{background:var(--crimson);border-color:var(--crimson);color:#fff}
+
+  .founder .wrap{display:grid;grid-template-columns:280px 1fr;gap:70px;align-items:center}
+  .founder img{width:100%}
+  .founder h2{margin-bottom:10px}
+  .role{font-size:19px;color:var(--gold);margin-bottom:20px}
+  .founder p{color:var(--muted);font-size:17px;font-weight:300;max-width:60ch}
+
+  .contact{background:var(--cream);text-align:center}
+  .contact .intro{margin:18px auto 38px}
+  .contact .rule{margin:0 auto 26px}
+  .mail{display:block;margin-top:22px;color:var(--muted);font-size:15px}
+
+  footer{border-top:1px solid var(--line);padding:34px 0;font-size:14px;color:var(--muted)}
+  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  footer em{font-style:normal;color:var(--gold)}
+
+  @media (max-width:900px){
+    nav .links{display:none}
+    .hero .wrap,.vision .wrap,.founder .wrap{grid-template-columns:1fr}
+    .hero .wrap{padding-bottom:110px}
+    .cols,.grid3{grid-template-columns:1fr}
+    .col{padding:30px 0 0;border-left:0;border-top:1px solid #ddd3c4;margin-top:30px}
+    .col:first-child{border-top:0;margin-top:0}
+    .vision .bird{margin:0}
+    .panel{position:relative;right:auto;bottom:auto;width:100%;margin-top:-20px}
+    .caption{position:static;margin-top:12px;display:block}
+    .brand span{font-size:22px}
+    .meta b{border-left:0;padding-left:0}
+    .founder .wrap{gap:30px}
+    .founder img{max-width:220px}
+    section{padding:80px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="assets/emblem.png" alt=""><span>FENIX</span></a>
+    <nav>
+      <span class="links">
+        <a href="#process"><span lang="en">Platform</span><span lang="uk">Платформа</span></a>
+        <a href="#how"><span lang="en">How it works</span><span lang="uk">Як це працює</span></a>
+        <a href="#founder"><span lang="en">About</span><span lang="uk">Про нас</span></a>
+        <a href="#contact"><span lang="en">Contact</span><span lang="uk">Контакти</span></a>
+      </span>
+      <div class="lang" role="group" aria-label="Language">
+        <button data-set="en">EN</button><button data-set="uk">UA</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" style="padding:0">
+  <svg class="deco" viewBox="0 0 1440 720" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#c41f37" stop-opacity=".0"/>
+        <stop offset=".35" stop-color="#b3192f" stop-opacity=".55"/>
+        <stop offset=".7" stop-color="#8f1123" stop-opacity=".35"/>
+        <stop offset="1" stop-color="#c41f37" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="silk2" x1="1" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#d32a43" stop-opacity=".45"/>
+        <stop offset=".6" stop-color="#9a1528" stop-opacity=".25"/>
+        <stop offset="1" stop-color="#9a1528" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="goldl" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#d8b97f" stop-opacity="0"/>
+        <stop offset=".4" stop-color="#c9a35b" stop-opacity=".9"/>
+        <stop offset="1" stop-color="#c9a35b" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <path d="M1440 70 C1330 130 1270 80 1190 180 C1120 265 1250 300 1440 265 Z" fill="url(#silk2)" opacity=".35"/>
+    <path d="M1440 60 C1330 120 1270 70 1190 170 C1120 255 1250 290 1440 255" stroke="#b3192f" stroke-opacity="0.1" stroke-width="1" fill="none"/>
+    <path d="M1440 67 C1330 127 1270 77 1190 177 C1120 262 1250 297 1440 262" stroke="#b3192f" stroke-opacity="0.13" stroke-width="2" fill="none"/>
+    <path d="M1440 74 C1330 134 1270 84 1190 184 C1120 269 1250 304 1440 269" stroke="#b3192f" stroke-opacity="0.16" stroke-width="3" fill="none"/>
+    <path d="M1440 81 C1330 141 1270 91 1190 191 C1120 276 1250 311 1440 276" stroke="#b3192f" stroke-opacity="0.19" stroke-width="1" fill="none"/>
+    <path d="M1440 88 C1330 148 1270 98 1190 198 C1120 283 1250 318 1440 283" stroke="#b3192f" stroke-opacity="0.1" stroke-width="2" fill="none"/>
+    <path d="M1440 95 C1330 155 1270 105 1190 205 C1120 290 1250 325 1440 290" stroke="#b3192f" stroke-opacity="0.13" stroke-width="3" fill="none"/>
+    <path d="M1440 102 C1330 162 1270 112 1190 212 C1120 297 1250 332 1440 297" stroke="#b3192f" stroke-opacity="0.16" stroke-width="1" fill="none"/>
+    <path d="M1440 109 C1330 169 1270 119 1190 219 C1120 304 1250 339 1440 304" stroke="#b3192f" stroke-opacity="0.19" stroke-width="2" fill="none"/>
+    <path d="M1440 116 C1330 176 1270 126 1190 226 C1120 311 1250 346 1440 311" stroke="#b3192f" stroke-opacity="0.1" stroke-width="3" fill="none"/>
+    <path d="M1440 123 C1330 183 1270 133 1190 233 C1120 318 1250 353 1440 318" stroke="#b3192f" stroke-opacity="0.13" stroke-width="1" fill="none"/>
+    <path d="M1440 130 C1330 190 1270 140 1190 240 C1120 325 1250 360 1440 325" stroke="#b3192f" stroke-opacity="0.16" stroke-width="2" fill="none"/>
+    <path d="M1440 137 C1330 197 1270 147 1190 247 C1120 332 1250 367 1440 332" stroke="#b3192f" stroke-opacity="0.19" stroke-width="3" fill="none"/>
+    <path d="M1440 144 C1330 204 1270 154 1190 254 C1120 339 1250 374 1440 339" stroke="#b3192f" stroke-opacity="0.1" stroke-width="1" fill="none"/>
+    <path d="M1440 151 C1330 211 1270 161 1190 261 C1120 346 1250 381 1440 346" stroke="#b3192f" stroke-opacity="0.13" stroke-width="2" fill="none"/>
+    <path d="M800 720 C880 610 810 520 930 440.0 C1000 390 990 320 910 270.0" stroke="#a3192d" stroke-opacity="0.08" stroke-width="1" fill="none"/>
+    <path d="M806 720 C886 610 816 520 936 438.0 C1006 390 996 320 916 273.0" stroke="#a3192d" stroke-opacity="0.115" stroke-width="2" fill="none"/>
+    <path d="M812 720 C892 610 822 520 942 436.0 C1012 390 1002 320 922 276.0" stroke="#a3192d" stroke-opacity="0.15000000000000002" stroke-width="3" fill="none"/>
+    <path d="M818 720 C898 610 828 520 948 434.0 C1018 390 1008 320 928 279.0" stroke="#a3192d" stroke-opacity="0.185" stroke-width="1" fill="none"/>
+    <path d="M824 720 C904 610 834 520 954 432.0 C1024 390 1014 320 934 282.0" stroke="#a3192d" stroke-opacity="0.22000000000000003" stroke-width="2" fill="none"/>
+    <path d="M830 720 C910 610 840 520 960 430.0 C1030 390 1020 320 940 285.0" stroke="#a3192d" stroke-opacity="0.08" stroke-width="3" fill="none"/>
+    <path d="M836 720 C916 610 846 520 966 428.0 C1036 390 1026 320 946 288.0" stroke="#a3192d" stroke-opacity="0.115" stroke-width="1" fill="none"/>
+    <path d="M842 720 C922 610 852 520 972 426.0 C1042 390 1032 320 952 291.0" stroke="#a3192d" stroke-opacity="0.15000000000000002" stroke-width="2" fill="none"/>
+    <path d="M848 720 C928 610 858 520 978 424.0 C1048 390 1038 320 958 294.0" stroke="#a3192d" stroke-opacity="0.185" stroke-width="3" fill="none"/>
+    <path d="M854 720 C934 610 864 520 984 422.0 C1054 390 1044 320 964 297.0" stroke="#a3192d" stroke-opacity="0.22000000000000003" stroke-width="1" fill="none"/>
+    <path d="M860 720 C940 610 870 520 990 420.0 C1060 390 1050 320 970 300.0" stroke="#a3192d" stroke-opacity="0.08" stroke-width="2" fill="none"/>
+    <path d="M866 720 C946 610 876 520 996 418.0 C1066 390 1056 320 976 303.0" stroke="#a3192d" stroke-opacity="0.115" stroke-width="3" fill="none"/>
+    <path d="M872 720 C952 610 882 520 1002 416.0 C1072 390 1062 320 982 306.0" stroke="#a3192d" stroke-opacity="0.15000000000000002" stroke-width="1" fill="none"/>
+    <path d="M878 720 C958 610 888 520 1008 414.0 C1078 390 1068 320 988 309.0" stroke="#a3192d" stroke-opacity="0.185" stroke-width="2" fill="none"/>
+    <path d="M884 720 C964 610 894 520 1014 412.0 C1084 390 1074 320 994 312.0" stroke="#a3192d" stroke-opacity="0.22000000000000003" stroke-width="3" fill="none"/>
+    <path d="M890 720 C970 610 900 520 1020 410.0 C1090 390 1080 320 1000 315.0" stroke="#a3192d" stroke-opacity="0.08" stroke-width="1" fill="none"/>
+    <g fill="none" stroke="url(#goldl)" stroke-width="1.2">
+      <path d="M720 20 C760 120 820 180 900 220"/>
+      <path d="M730 10 C780 110 840 170 930 205"/>
+      <path d="M745 0 C800 100 860 160 955 190"/>
+      <path d="M760 0 C820 95 880 150 980 175"/>
+      <path d="M840 720 C860 640 900 600 960 580"/>
+      <path d="M860 720 C885 650 925 610 990 595"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow"><span lang="en">Clinician-led. Technology-assisted.</span><span lang="uk">Під керуванням клініциста. З підтримкою технологій.</span></div>
+      <h1><span lang="en">A new perspective on trauma care.</span><span lang="uk">Новий погляд на терапію травми.</span></h1>
+      <p class="lead"><span lang="en">AI-assisted VR software for clinician-led trauma therapy and research.</span><span lang="uk">VR-програма з підтримкою ШІ для терапії травми та досліджень під керуванням клініциста.</span></p>
+      <div class="actions">
+        <a class="btn primary" href="#contact"><span lang="en">Partner with us</span><span lang="uk">Стати партнером</span> <span aria-hidden="true">→</span></a>
+        <a class="btn ghost" href="#how"><span lang="en">How it works</span><span lang="uk">Як це працює</span></a>
+      </div>
+      <div class="meta"><i></i><span><span lang="en">Prototype in development</span><span lang="uk">Прототип у розробці</span></span><b><span lang="en">Designed for Meta Quest</span><span lang="uk">Для Meta Quest</span></b></div>
+    </div>
+    <div class="shot">
+      <div class="card"><img src="assets/interface.jpg" alt="Fenix interface concept: a calm room with a fireplace and a lake view"></div>
+      <div class="panel" aria-hidden="true">
+        <div style="display:flex;justify-content:space-between;margin-bottom:10px"><span><span lang="en">Therapist workspace</span><span lang="uk">Робоче місце терапевта</span></span><span style="color:#aaa">···</span></div>
+        <div class="row"><div class="thumb"></div><span><span lang="en">Scene: Safe space</span><span lang="uk">Сцена: безпечне місце</span></span></div>
+        <small><span lang="en">Session controls</span><span lang="uk">Керування сеансом</span></small>
+        <div class="ctrl"><span>❚❚ <span lang="en">Pause</span><span lang="uk">Пауза</span></span><span class="safe">⌂ <span lang="en">Return to safe space</span><span lang="uk">Назад у безпечне місце</span></span></div>
+      </div>
+      <div class="caption"><span lang="en">Interface concept</span><span lang="uk">Концепт інтерфейсу</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2><span lang="en">Built around the therapeutic process</span><span lang="uk">Побудовано навколо терапевтичного процесу</span></h2>
+    <div class="cols">
+      <div class="col">
+        <div class="num">01</div>
+        <h3><span lang="en">Controlled exposure</span><span lang="uk">Керована експозиція</span></h3>
+        <p><span lang="en">Virtual environments built from the client's own words, with intensity the therapist adjusts step by step.</span><span lang="uk">Віртуальні простори, створені зі слів самого клієнта, з інтенсивністю, яку терапевт змінює крок за кроком.</span></p>
+      </div>
+      <div class="col">
+        <div class="num">02</div>
+        <h3><span lang="en">Therapist oversight</span><span lang="uk">Контроль терапевта</span></h3>
+        <p><span lang="en">Session controls designed around the therapist. One button returns the client to their safe place at any moment.</span><span lang="uk">Керування сеансом створене для терапевта. Одна кнопка будь-якої миті повертає клієнта в безпечне місце.</span></p>
+      </div>
+      <div class="col">
+        <div class="num">03</div>
+        <h3><span lang="en">Research-driven development</span><span lang="uk">Розвиток на основі досліджень</span></h3>
+        <p><span lang="en">Pilot evaluation is planned, with results to be published.</span><span lang="uk">Заплановано пілотну оцінку з публікацією результатів.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="steps" id="how">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2><span lang="en">How a Fenix session works</span><span lang="uk">Як проходить сеанс у Fenix</span></h2>
+    <p class="intro"><span lang="en">Three steps from a client's own words to a guided session in the headset.</span><span lang="uk">Три кроки від слів клієнта до сеансу в шоломі під керуванням терапевта.</span></p>
+    <div class="grid3">
+      <div class="step">
+        <div class="k"><span lang="en">Step 1</span><span lang="uk">Крок 1</span></div>
+        <h3><span lang="en">Describe</span><span lang="uk">Опис</span></h3>
+        <p><span lang="en">The client describes where they feel safe and what happened to them. The therapist types both: a safe place, such as a wooden cabin with a fireplace, and an exposure setting, such as a crowded airport.</span><span lang="uk">Клієнт розповідає, де почувається в безпеці і що з ним сталося. Терапевт вводить обидва описи: безпечне місце, наприклад дерев'яний будиночок з каміном, і обстановку для експозиції, наприклад людний аеропорт.</span></p>
+      </div>
+      <div class="step">
+        <div class="k"><span lang="en">Step 2</span><span lang="uk">Крок 2</span></div>
+        <h3><span lang="en">AI builds the spaces</span><span lang="uk">ШІ створює простори</span></h3>
+        <p><span lang="en">Fenix turns both descriptions into virtual environments with matching ambient sound and sends them to a Meta Quest headset.</span><span lang="uk">Fenix перетворює обидва описи на віртуальні середовища з відповідним звуком і передає їх у шолом Meta Quest.</span></p>
+      </div>
+      <div class="step">
+        <div class="k"><span lang="en">Step 3</span><span lang="uk">Крок 3</span></div>
+        <h3><span lang="en">Graded exposure</span><span lang="uk">Поступова експозиція</span></h3>
+        <p><span lang="en">The therapist controls intensity step by step: how many people, how close, how loud. The safe place is always one button away.</span><span lang="uk">Терапевт крок за кроком керує інтенсивністю: скільки людей, як близько, як гучно. Безпечне місце завжди на відстані однієї кнопки.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="vision">
+  <div class="wrap">
+    <div>
+      <div class="rule"></div>
+      <div class="eyebrow"><span lang="en">Our vision</span><span lang="uk">Наше бачення</span></div>
+      <h2><span lang="en">Where the End Becomes a New Beginning.</span><span lang="uk">Там, де кінець стає новим початком.</span></h2>
+      <div class="rule"></div>
+      <p><span lang="en">We envision a future where technology expands what's possible in trauma care — helping more people find relief, renew their sense of self, and move forward with greater freedom.</span><span lang="uk">Ми бачимо майбутнє, де технології розширюють можливості допомоги при травмі — щоб більше людей знаходили полегшення, відновлювали відчуття себе і рухалися далі вільніше.</span></p>
+    </div>
+    <img class="bird" src="assets/phoenix-line.jpg" alt="">
+  </div>
+</section>
+
+<section class="road">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2><span lang="en">From prototype to clinic</span><span lang="uk">Від прототипу до клініки</span></h2>
+    <div class="grid3">
+      <div class="step">
+        <span class="tag now"><span lang="en">Now</span><span lang="uk">Зараз</span></span>
+        <h3><span lang="en">Working prototype</span><span lang="uk">Робочий прототип</span></h3>
+        <p><span lang="en">Runs on Meta Quest 3S: a walkable safe room, AI-generated exposure scenes with sound, and therapist controls.</span><span lang="uk">Працює на Meta Quest 3S: безпечна кімната, якою можна ходити, сцени експозиції зі звуком, створені ШІ, і керування терапевтом.</span></p>
+      </div>
+      <div class="step">
+        <span class="tag"><span lang="en">Next</span><span lang="uk">Далі</span></span>
+        <h3><span lang="en">Walkable 3D exposure</span><span lang="uk">3D-експозиція</span></h3>
+        <p><span lang="en">3D exposure scenes the client can move through, with people and levels of intensity the therapist can adjust.</span><span lang="uk">3D-сцени експозиції, якими клієнт може рухатися, з людьми та рівнями інтенсивності, які налаштовує терапевт.</span></p>
+      </div>
+      <div class="step">
+        <span class="tag"><span lang="en">Then</span><span lang="uk">Потім</span></span>
+        <h3><span lang="en">Phone app and pilot</span><span lang="uk">Застосунок і пілот</span></h3>
+        <p><span lang="en">A phone app for the therapist to describe a place and send it to the headset, followed by pilot sessions and published results.</span><span lang="uk">Застосунок для терапевта на телефоні: описати місце й надіслати його в шолом. Потім пілотні сеанси та публікація результатів.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="founder" id="founder" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <img src="assets/emblem.png" alt="">
+    <div>
+      <div class="eyebrow" style="margin-bottom:14px"><span lang="en">Founder</span><span lang="uk">Засновниця</span></div>
+      <h2>Daria Handkammer</h2>
+      <div class="role"><span lang="en">Psychiatrist-psychotherapist</span><span lang="uk">Лікарка-психіатр, психотерапевтка</span></div>
+      <p><span lang="en">Specialising in PTSD, complex PTSD, borderline personality disorder and trauma. Member of the American Psychiatric Association and the American Psychological Association.</span><span lang="uk">Спеціалізація: ПТСР, комплексний ПТСР, межовий розлад особистості та травма. Членкиня Американської психіатричної асоціації та Американської психологічної асоціації.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2><span lang="en">Interested in a pilot?</span><span lang="uk">Цікавить пілот?</span></h2>
+    <p class="intro"><span lang="en">We are looking for trauma-focused therapists and clinics to join a pilot, and for grant partners and investors who want to help bring Fenix to clinics.</span><span lang="uk">Шукаємо терапевтів і клініки, що працюють з травмою, для участі в пілоті, а також грантових партнерів та інвесторів, які хочуть допомогти привести Fenix у клініки.</span></p>
+    <a class="btn primary" href="mailto:feizadaria@gmail.com?subject=Fenix"><span lang="en">Write to us</span><span lang="uk">Написати нам</span> <span aria-hidden="true">→</span></a>
+    <span class="mail">feizadaria@gmail.com</span>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Fenix</span>
+    <em><span lang="en">Where the End Becomes a New Beginning</span><span lang="uk">Там, де кінець стає новим початком</span></em>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var root=document.documentElement, saved=null;
+    try{ saved=localStorage.getItem('fenix-lang'); }catch(e){}
+    var q=new URLSearchParams(location.search).get('lang');
+    function set(l){
+      root.lang=l;
+      document.querySelectorAll('.lang button').forEach(function(b){ b.classList.toggle('on', b.dataset.set===l); });
+      try{ localStorage.setItem('fenix-lang', l); }catch(e){}
+    }
+    set(q==='uk'||q==='ua' ? 'uk' : q==='en' ? 'en' : (saved || ((navigator.language||'').slice(0,2)==='uk' ? 'uk' : 'en')));
+    document.querySelectorAll('.lang button').forEach(function(b){ b.addEventListener('click', function(){ set(b.dataset.set); }); });
+  })();
+</script>
+</body>
+</html>
