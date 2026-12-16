@@ -4,153 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fenix — AI-assisted VR for trauma therapy</title>
-<meta name="claude:search" content="Bilingual (English and Ukrainian) landing page for Fenix, AI-assisted VR software for clinician-led trauma therapy. Ivory and gold design with crimson accents, an interface mock-up, process steps, a dark vision section with a golden phoenix, a roadmap, founder and contact sections. A startup or project website.">
-<meta name="description" content="Fenix is AI-assisted VR software for clinician-led trauma therapy and research. Personalised safe places and graded exposure on Meta Quest.">
+<meta name="description" content="Fenix is AI-assisted VR software for clinician-led trauma therapy: individual safe places and graded exposure on Meta Quest.">
 <link rel="icon" href="assets/emblem.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --ivory:#fbf8f3; --cream:#f4ede2; --ink:#161616; --muted:#5f5a54;
-    --gold:#b8955a; --gold-soft:#d9c19a; --crimson:#a3192d; --crimson-dark:#861425;
-    --night:#171717; --line:rgba(184,149,90,.45);
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{overflow-x:hidden;font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--ivory);line-height:1.55;-webkit-font-smoothing:antialiased}
-  a{color:inherit}
-  img{max-width:100%;display:block}
-  .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
-  html[lang=en] [lang=uk], html[lang=uk] [lang=en]{display:none!important}
-
-  /* header */
-  header{position:sticky;top:0;z-index:20;background:rgba(251,248,243,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-  .bar{display:flex;align-items:center;justify-content:space-between;height:84px}
-  .brand{display:flex;align-items:center;gap:14px;text-decoration:none}
-  .brand img{width:56px;height:auto}
-  .brand span{font-weight:300;font-size:26px;letter-spacing:.38em;color:var(--ink)}
-  nav{display:flex;align-items:center;gap:34px;font-size:15px}
-  nav .links{display:flex;gap:34px}
-  nav a{text-decoration:none;color:var(--ink);opacity:.85}
-  nav a:hover{opacity:1;color:var(--crimson)}
-  .lang{display:flex;border:1px solid var(--line);border-radius:2px;overflow:hidden}
-  .lang button{background:none;border:0;font:inherit;font-size:13px;letter-spacing:.08em;padding:6px 10px;cursor:pointer;color:var(--muted)}
-  .lang button.on{background:var(--ink);color:#fff}
-
-  /* hero */
-  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
-  .hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;min-height:640px;padding-top:56px;padding-bottom:72px;position:relative;z-index:2}
-  .eyebrow{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:500}
-  h1{font-weight:400;font-size:clamp(44px,6.2vw,84px);line-height:1.02;letter-spacing:-.025em;margin:22px 0 26px}
-  .lead{font-size:clamp(18px,1.8vw,23px);font-weight:300;color:#3c3833;max-width:30ch}
-  .actions{display:flex;flex-wrap:wrap;gap:18px;margin:38px 0 34px}
-  .btn{display:inline-flex;align-items:center;gap:14px;padding:17px 30px;font-size:16px;text-decoration:none;border:1px solid var(--gold);transition:.2s}
-  .btn.primary{background:var(--crimson);border-color:var(--crimson);color:#fff}
-  .btn.primary:hover{background:var(--crimson-dark)}
-  .btn.ghost:hover{background:var(--cream)}
-  .meta{display:flex;align-items:center;gap:18px;font-size:14px;color:var(--muted);flex-wrap:wrap}
-  .meta i{display:inline-block;width:36px;height:1px;background:var(--gold)}
-  .meta b{font-weight:400;border-left:1px solid #cfc6b8;padding-left:18px}
-
-  .shot{position:relative}
-  .card{position:relative;background:#fff;border:1px solid #e7ddcf;border-radius:14px;padding:10px;box-shadow:0 30px 60px -30px rgba(60,40,20,.35)}
-  .card img{border-radius:8px;width:100%}
-  .panel{position:absolute;right:-18px;bottom:-70px;width:58%;background:rgba(255,255,255,.96);border:1px solid #e7ddcf;border-radius:12px;padding:14px 16px;box-shadow:0 24px 40px -24px rgba(60,40,20,.4);font-size:12.5px}
-  .panel .row{display:flex;align-items:center;gap:10px;border:1px solid #eee5d8;border-radius:6px;padding:8px}
-  .panel .thumb{width:72px;height:40px;border-radius:4px;background:url(assets/room.jpg) center/cover}
-  .panel small{display:block;color:var(--muted);margin:10px 0 6px}
-  .ctrl{display:flex;gap:8px}
-  .ctrl>span{flex:1;border:1px solid #e7ddcf;border-radius:6px;padding:9px;text-align:center}
-  .ctrl>.safe{flex:1.6;background:var(--crimson);border-color:var(--crimson);color:#fff}
-  .caption{position:absolute;left:0;bottom:-40px;font-size:12px;color:var(--muted)}
-  .deco{position:absolute;inset:0;z-index:1;pointer-events:none}
-
-  /* sections */
-  section{padding:110px 0}
-  .rule{width:52px;height:1px;background:var(--gold);margin-bottom:26px}
-  h2{font-weight:400;font-size:clamp(32px,4vw,52px);line-height:1.1;letter-spacing:-.02em}
-  .cols{display:grid;grid-template-columns:repeat(3,1fr);margin-top:60px}
-  .col{padding:0 40px;border-left:1px solid #ddd3c4}
-  .col:first-child{padding-left:0;border-left:0}
-  .num{width:52px;height:52px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:17px}
-  .col h3{font-weight:400;font-size:24px;margin:26px 0 20px;line-height:1.25}
-  .col h3::after{content:"";display:block;width:52px;height:1px;background:var(--gold);margin-top:20px}
-  .col p{color:var(--muted);font-size:17px;font-weight:300}
-
-  .steps{background:var(--cream)}
-  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px}
-  .step{background:var(--ivory);border:1px solid #e5d9c6;padding:34px 30px}
-  .step .k{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
-  .step h3{font-weight:500;font-size:22px;margin:14px 0 12px}
-  .step p{color:var(--muted);font-weight:300}
-  .intro{color:var(--muted);font-size:18px;font-weight:300;max-width:60ch;margin-top:18px}
-
-  .vision{background:var(--night);color:#f3ede4;position:relative;overflow:hidden;padding:120px 0}
-  .vision .wrap{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px}
-  .vision .eyebrow{letter-spacing:.3em}
-  .vision h2{color:#fff;font-size:clamp(34px,4.2vw,56px);margin:22px 0 30px}
-  .vision p{font-weight:300;font-size:18px;color:#d8d0c4;max-width:42ch}
-  .vision .bird{position:relative;margin:-60px -80px -60px 0;-webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent);mask-image:radial-gradient(closest-side,#000 70%,transparent)}
-
-  .road .grid3 .step{background:#fff}
-  .tag{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:5px 10px;border:1px solid var(--gold);color:var(--gold)}
-  .tag.now{background:var(--crimson);border-color:var(--crimson);color:#fff}
-
-  .founder .wrap{display:grid;grid-template-columns:280px 1fr;gap:70px;align-items:center}
-  .founder img{width:100%}
-  .founder h2{margin-bottom:10px}
-  .role{font-size:19px;color:var(--gold);margin-bottom:20px}
-  .founder p{color:var(--muted);font-size:17px;font-weight:300;max-width:60ch}
-
-  .contact{background:var(--cream);text-align:center}
-  .contact .intro{margin:18px auto 38px}
-  .contact .rule{margin:0 auto 26px}
-  .mail{display:block;margin-top:22px;color:var(--muted);font-size:15px}
-
-  footer{border-top:1px solid var(--line);padding:34px 0;font-size:14px;color:var(--muted)}
-  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-  footer em{font-style:normal;color:var(--gold)}
-
-  @media (max-width:900px){
-    nav .links{display:none}
-    .hero .wrap,.vision .wrap,.founder .wrap{grid-template-columns:1fr}
-    .hero .wrap{padding-bottom:110px}
-    .cols,.grid3{grid-template-columns:1fr}
-    .col{padding:30px 0 0;border-left:0;border-top:1px solid #ddd3c4;margin-top:30px}
-    .col:first-child{border-top:0;margin-top:0}
-    .vision .bird{margin:0}
-    .panel{position:relative;right:auto;bottom:auto;width:100%;margin-top:-20px}
-    .caption{position:static;margin-top:12px;display:block}
-    .brand span{font-size:22px}
-    .meta b{border-left:0;padding-left:0}
-    .founder .wrap{gap:30px}
-    .founder img{max-width:220px}
-    section{padding:80px 0}
-  }
-</style>
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-
 <header>
   <div class="wrap bar">
-    <a class="brand" href="#top"><img src="assets/emblem.png" alt=""><span>FENIX</span></a>
+    <a class="brand" href="index.html"><img src="assets/emblem.png" alt=""><span>FENIX</span></a>
     <nav>
       <span class="links">
-        <a href="#process"><span lang="en">Platform</span><span lang="uk">Платформа</span></a>
-        <a href="#how"><span lang="en">How it works</span><span lang="uk">Як це працює</span></a>
-        <a href="#founder"><span lang="en">About</span><span lang="uk">Про нас</span></a>
-        <a href="#contact"><span lang="en">Contact</span><span lang="uk">Контакти</span></a>
+        <a href="platform.html"><span lang="en">Platform</span><span lang="uk">Платформа</span></a>
+        <span class="dd"><a href="index.html#applications"><span lang="en">Applications</span><span lang="uk">Застосування</span></a><span class="menu"><a href="ptsd.html"><span lang="en">PTSD &amp; complex PTSD</span><span lang="uk">ПТСР і комплексний ПТСР</span><small><span lang="en">Trauma-focused exposure</span><span lang="uk">Експозиція, сфокусована на травмі</span></small></a><a href="phobias.html"><span lang="en">Phobias &amp; anxiety</span><span lang="uk">Фобії та тривога</span><small><span lang="en">Crowds, flying, driving, panic</span><span lang="uk">Натовп, польоти, водіння, паніка</span></small></a><a href="bpd.html"><span lang="en">Borderline personality disorder</span><span lang="uk">Межовий розлад особистості</span><small><span lang="en">Trauma module within BPD care</span><span lang="uk">Травма-модуль у терапії МРО</span></small></a><a href="safe-place.html"><span lang="en">Relaxation &amp; safe place</span><span lang="uk">Релаксація і безпечне місце</span><small><span lang="en">Stabilisation and grounding</span><span lang="uk">Стабілізація та заземлення</span></small></a></span></span>
+        <a href="tutorials.html"><span lang="en">Tutorials</span><span lang="uk">Навчання</span></a>
+        <span class="dd"><a href="resources.html"><span lang="en">Resources</span><span lang="uk">Ресурси</span></a><span class="menu"><a href="resources.html#research"><span lang="en">Research library</span><span lang="uk">Бібліотека досліджень</span></a><a href="resources.html#safety"><span lang="en">Safety &amp; contraindications</span><span lang="uk">Безпека та протипоказання</span></a><a href="resources.html#faq"><span lang="en">FAQ</span><span lang="uk">Питання та відповіді</span></a><a href="resources.html#downloads"><span lang="en">Downloads &amp; media</span><span lang="uk">Матеріали та медіа</span></a></span></span>
+        <a href="about.html"><span lang="en">About</span><span lang="uk">Про нас</span></a>
+        <a class="navbtn" href="about.html#contact"><span lang="en">Join the pilot</span><span lang="uk">Долучитися до пілоту</span></a>
       </span>
-      <div class="lang" role="group" aria-label="Language">
-        <button data-set="en">EN</button><button data-set="uk">UA</button>
-      </div>
+      <div class="lang" role="group" aria-label="Language"><button data-set="en">EN</button><button data-set="uk">UA</button></div>
+      <button class="burger" aria-label="Menu">☰</button>
     </nav>
   </div>
 </header>
-
 <main id="top">
-
 <section class="hero" style="padding:0">
   <svg class="deco" viewBox="0 0 1440 720" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
     <defs>
@@ -215,12 +94,12 @@
     <div>
       <div class="eyebrow"><span lang="en">Clinician-led. Technology-assisted.</span><span lang="uk">Під керуванням клініциста. З підтримкою технологій.</span></div>
       <h1><span lang="en">A new perspective on trauma care.</span><span lang="uk">Новий погляд на терапію травми.</span></h1>
-      <p class="lead"><span lang="en">AI-assisted VR software for clinician-led trauma therapy and research.</span><span lang="uk">VR-програма з підтримкою ШІ для терапії травми та досліджень під керуванням клініциста.</span></p>
+      <p class="lead"><span lang="en">AI-assisted VR software that turns a client’s own words into a safe place and a graded path through what they fear.</span><span lang="uk">VR-програма з підтримкою ШІ, яка перетворює слова клієнта на безпечне місце і поступовий шлях крізь те, чого він боїться.</span></p>
       <div class="actions">
-        <a class="btn primary" href="#contact"><span lang="en">Partner with us</span><span lang="uk">Стати партнером</span> <span aria-hidden="true">→</span></a>
-        <a class="btn ghost" href="#how"><span lang="en">How it works</span><span lang="uk">Як це працює</span></a>
+        <a class="btn primary" href="about.html#contact"><span lang="en">Join the pilot</span><span lang="uk">Долучитися до пілоту</span> <span aria-hidden="true">→</span></a>
+        <a class="btn ghost" href="platform.html"><span lang="en">Explore the platform</span><span lang="uk">Про платформу</span></a>
       </div>
-      <div class="meta"><i></i><span><span lang="en">Prototype in development</span><span lang="uk">Прототип у розробці</span></span><b><span lang="en">Designed for Meta Quest</span><span lang="uk">Для Meta Quest</span></b></div>
+      <div class="meta"><i></i><span><span lang="en">In use at two rehabilitation centres in Ukraine</span><span lang="uk">Використовується у двох реабілітаційних центрах в Україні</span></span><b><span lang="en">Built for Meta Quest</span><span lang="uk">Для Meta Quest</span></b></div>
     </div>
     <div class="shot">
       <div class="card"><img src="assets/interface.jpg" alt="Fenix interface concept: a calm room with a fireplace and a lake view"></div>
@@ -233,137 +112,66 @@
       <div class="caption"><span lang="en">Interface concept</span><span lang="uk">Концепт інтерфейсу</span></div>
     </div>
   </div>
-</section>
-
-<section id="process">
-  <div class="wrap">
-    <div class="rule"></div>
-    <h2><span lang="en">Built around the therapeutic process</span><span lang="uk">Побудовано навколо терапевтичного процесу</span></h2>
+</section><section><div class="wrap"><div class="rule"></div><h2><span lang="en">Who Fenix is for</span><span lang="uk">Для кого Fenix</span></h2><p class="intro"><span lang="en">Fenix is a clinical tool. It is used by a therapist with a client, never as self-help.</span><span lang="uk">Fenix — клінічний інструмент. Ним користується терапевт разом із клієнтом, а не як засобом самодопомоги.</span></p><div class="cards three"><div class="tile"><h3><span lang="en">Psychotherapists in private practice</span><span lang="uk">Психотерапевти у приватній практиці</span></h3><p><span lang="en">Bring exposure work into the office when in vivo exposure is impractical, unsafe or impossible to repeat.</span><span lang="uk">Експозиційна робота прямо в кабінеті, коли експозиція in vivo непрактична, небезпечна чи її неможливо повторити.</span></p></div><div class="tile"><h3><span lang="en">Clinics &amp; rehabilitation centres</span><span lang="uk">Клініки та реабілітаційні центри</span></h3><p><span lang="en">Add VR sessions to trauma and rehabilitation programmes, including for veterans and people displaced by war.</span><span lang="uk">VR-сеанси як частина програм роботи з травмою та реабілітації, зокрема для ветеранів і людей, переміщених через війну.</span></p></div><div class="tile"><h3><span lang="en">Researchers &amp; grant partners</span><span lang="uk">Дослідники та грантові партнери</span></h3><p><span lang="en">Support pilot evaluation of individualised, AI-generated exposure in trauma care.</span><span lang="uk">Підтримайте пілотну оцінку індивідуалізованої експозиції, створеної ШІ, у терапії травми.</span></p></div></div></div></section><section id="process" class="cream"><div class="wrap">
+    <div class="rule"></div><h2><span lang="en">Built around the therapeutic process</span><span lang="uk">Побудовано навколо терапевтичного процесу</span></h2>
     <div class="cols">
-      <div class="col">
-        <div class="num">01</div>
-        <h3><span lang="en">Controlled exposure</span><span lang="uk">Керована експозиція</span></h3>
-        <p><span lang="en">Virtual environments built from the client's own words, with intensity the therapist adjusts step by step.</span><span lang="uk">Віртуальні простори, створені зі слів самого клієнта, з інтенсивністю, яку терапевт змінює крок за кроком.</span></p>
-      </div>
-      <div class="col">
-        <div class="num">02</div>
-        <h3><span lang="en">Therapist oversight</span><span lang="uk">Контроль терапевта</span></h3>
-        <p><span lang="en">Session controls designed around the therapist. One button returns the client to their safe place at any moment.</span><span lang="uk">Керування сеансом створене для терапевта. Одна кнопка будь-якої миті повертає клієнта в безпечне місце.</span></p>
-      </div>
-      <div class="col">
-        <div class="num">03</div>
-        <h3><span lang="en">Research-driven development</span><span lang="uk">Розвиток на основі досліджень</span></h3>
-        <p><span lang="en">Pilot evaluation is planned, with results to be published.</span><span lang="uk">Заплановано пілотну оцінку з публікацією результатів.</span></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="steps" id="how">
-  <div class="wrap">
-    <div class="rule"></div>
-    <h2><span lang="en">How a Fenix session works</span><span lang="uk">Як проходить сеанс у Fenix</span></h2>
-    <p class="intro"><span lang="en">Three steps from a client's own words to a guided session in the headset.</span><span lang="uk">Три кроки від слів клієнта до сеансу в шоломі під керуванням терапевта.</span></p>
+      <div class="col"><div class="num">01</div><h3><span lang="en">Individual, not stock</span><span lang="uk">Індивідуально, а не з бібліотеки</span></h3><p><span lang="en">Every scene is generated from the client’s own description, not chosen from a library of stock videos.</span><span lang="uk">Кожна сцена створюється з опису самого клієнта, а не обирається з бібліотеки готових відео.</span></p></div>
+      <div class="col"><div class="num">02</div><h3><span lang="en">Graded escalation</span><span lang="uk">Поступове посилення</span></h3><p><span lang="en">The scene changes step by step, from a distant hint of the trigger to the moment itself, at the pace the therapist sets.</span><span lang="uk">Сцена змінюється крок за кроком — від віддаленого натяку на тригер до самого моменту — у темпі, який задає терапевт.</span></p></div>
+      <div class="col"><div class="num">03</div><h3><span lang="en">Therapist in control</span><span lang="uk">Терапевт керує</span></h3><p><span lang="en">Pause at any moment. One button returns the client to their safe place.</span><span lang="uk">Пауза будь-якої миті. Одна кнопка повертає клієнта в його безпечне місце.</span></p></div>
+    </div></div></section><section id="applications"><div class="wrap"><div class="rule"></div><h2><span lang="en">Clinical applications</span><span lang="uk">Клінічні застосування</span></h2><p class="intro"><span lang="en">Fenix is developed by a psychiatrist-psychotherapist specialising in trauma. These are the areas we work in.</span><span lang="uk">Fenix розробляє лікарка-психіатр, психотерапевтка, що спеціалізується на травмі. Ось напрями, з якими ми працюємо.</span></p><div class="cards four"><a class="tile" href="ptsd.html"><h3><span lang="en">PTSD &amp; complex PTSD</span><span lang="uk">ПТСР і комплексний ПТСР</span></h3><p><span lang="en">Trauma-focused exposure</span><span lang="uk">Експозиція, сфокусована на травмі</span></p><span class="more"><span lang="en">Learn more</span><span lang="uk">Детальніше</span> →</span></a><a class="tile" href="phobias.html"><h3><span lang="en">Phobias &amp; anxiety</span><span lang="uk">Фобії та тривога</span></h3><p><span lang="en">Crowds, flying, driving, panic</span><span lang="uk">Натовп, польоти, водіння, паніка</span></p><span class="more"><span lang="en">Learn more</span><span lang="uk">Детальніше</span> →</span></a><a class="tile" href="bpd.html"><h3><span lang="en">Borderline personality disorder</span><span lang="uk">Межовий розлад особистості</span></h3><p><span lang="en">Trauma module within BPD care</span><span lang="uk">Травма-модуль у терапії МРО</span></p><span class="more"><span lang="en">Learn more</span><span lang="uk">Детальніше</span> →</span></a><a class="tile" href="safe-place.html"><h3><span lang="en">Relaxation &amp; safe place</span><span lang="uk">Релаксація і безпечне місце</span></h3><p><span lang="en">Stabilisation and grounding</span><span lang="uk">Стабілізація та заземлення</span></p><span class="more"><span lang="en">Learn more</span><span lang="uk">Детальніше</span> →</span></a></div></div></section><section class="steps" id="how"><div class="wrap">
+    <div class="rule"></div><h2><span lang="en">How a Fenix session works</span><span lang="uk">Як проходить сеанс у Fenix</span></h2><p class="intro"><span lang="en">From a client’s own words to a guided session in the headset.</span><span lang="uk">Від слів клієнта до сеансу в шоломі під керуванням терапевта.</span></p>
     <div class="grid3">
-      <div class="step">
-        <div class="k"><span lang="en">Step 1</span><span lang="uk">Крок 1</span></div>
-        <h3><span lang="en">Describe</span><span lang="uk">Опис</span></h3>
-        <p><span lang="en">The client describes where they feel safe and what happened to them. The therapist types both: a safe place, such as a wooden cabin with a fireplace, and an exposure setting, such as a crowded airport.</span><span lang="uk">Клієнт розповідає, де почувається в безпеці і що з ним сталося. Терапевт вводить обидва описи: безпечне місце, наприклад дерев'яний будиночок з каміном, і обстановку для експозиції, наприклад людний аеропорт.</span></p>
-      </div>
-      <div class="step">
-        <div class="k"><span lang="en">Step 2</span><span lang="uk">Крок 2</span></div>
-        <h3><span lang="en">AI builds the spaces</span><span lang="uk">ШІ створює простори</span></h3>
-        <p><span lang="en">Fenix turns both descriptions into virtual environments with matching ambient sound and sends them to a Meta Quest headset.</span><span lang="uk">Fenix перетворює обидва описи на віртуальні середовища з відповідним звуком і передає їх у шолом Meta Quest.</span></p>
-      </div>
-      <div class="step">
-        <div class="k"><span lang="en">Step 3</span><span lang="uk">Крок 3</span></div>
-        <h3><span lang="en">Graded exposure</span><span lang="uk">Поступова експозиція</span></h3>
-        <p><span lang="en">The therapist controls intensity step by step: how many people, how close, how loud. The safe place is always one button away.</span><span lang="uk">Терапевт крок за кроком керує інтенсивністю: скільки людей, як близько, як гучно. Безпечне місце завжди на відстані однієї кнопки.</span></p>
-      </div>
+      <div class="step"><div class="k"><span lang="en">Step 1</span><span lang="uk">Крок 1</span></div><h3><span lang="en">Describe</span><span lang="uk">Опис</span></h3><p><span lang="en">The client describes where they feel safe and what they fear. The therapist types a short description of each.</span><span lang="uk">Клієнт розповідає, де почувається в безпеці і чого боїться. Терапевт вводить короткий опис кожного з них.</span></p></div>
+      <div class="step"><div class="k"><span lang="en">Step 2</span><span lang="uk">Крок 2</span></div><h3><span lang="en">AI builds the spaces</span><span lang="uk">ШІ створює простори</span></h3><p><span lang="en">Fenix generates an individual 3D scene with matching ambient sound, in about 15–20 minutes, and sends it to the headset.</span><span lang="uk">Fenix створює індивідуальну 3D-сцену з відповідним звуком приблизно за 15–20 хвилин і передає її в шолом.</span></p></div>
+      <div class="step"><div class="k"><span lang="en">Step 3</span><span lang="uk">Крок 3</span></div><h3><span lang="en">Graded exposure</span><span lang="uk">Поступова експозиція</span></h3><p><span lang="en">The therapist moves the scene up the ladder one step at a time. The safe place is always one button away.</span><span lang="uk">Терапевт піднімає сцену щаблями драбини по одному кроку. Безпечне місце завжди на відстані однієї кнопки.</span></p></div>
     </div>
-  </div>
-</section>
-
-<section class="vision">
-  <div class="wrap">
-    <div>
-      <div class="rule"></div>
-      <div class="eyebrow"><span lang="en">Our vision</span><span lang="uk">Наше бачення</span></div>
-      <h2><span lang="en">Where the End Becomes a New Beginning.</span><span lang="uk">Там, де кінець стає новим початком.</span></h2>
-      <div class="rule"></div>
-      <p><span lang="en">We envision a future where technology expands what's possible in trauma care — helping more people find relief, renew their sense of self, and move forward with greater freedom.</span><span lang="uk">Ми бачимо майбутнє, де технології розширюють можливості допомоги при травмі — щоб більше людей знаходили полегшення, відновлювали відчуття себе і рухалися далі вільніше.</span></p>
-    </div>
-    <img class="bird" src="assets/phoenix-line.jpg" alt="">
-  </div>
-</section>
-
-<section class="road">
+    <div style="margin-top:40px"><a class="btn ghost" href="tutorials.html#session"><span lang="en">Read the session guide</span><span lang="uk">Посібник із проведення сеансу</span> →</a></div>
+  </div></section><section><div class="wrap"><div class="rule"></div><h2><span lang="en">Where Fenix is today</span><span lang="uk">Де Fenix сьогодні</span></h2><div class="facts">
+  <div><b>2</b><span><span lang="en">rehabilitation centres in Ukraine using Fenix with clients since 2025</span><span lang="uk">реабілітаційні центри в Україні, де Fenix використовують з клієнтами з 2025 року</span></span></div>
+  <div><b>15–20 <span lang="en">min</span><span lang="uk">хв</span></b><span><span lang="en">to generate an individual 3D scene for one client</span><span lang="uk">щоб створити індивідуальну 3D-сцену для одного клієнта</span></span></div>
+  <div><b>Meta</b><span><span lang="en">Horizon Start developer programme member</span><span lang="uk">учасник програми для розробників Horizon Start</span></span></div>
+</div></div></section><section class="cream"><div class="wrap"><div class="rule"></div><h2><span lang="en">Learn and explore</span><span lang="uk">Навчання та ресурси</span></h2><div class="cards"><a class="tile" href="tutorials.html"><h3><span lang="en">Tutorials</span><span lang="uk">Посібники</span></h3><p><span lang="en">Step-by-step guides: writing a safe-place description, building an exposure ladder, running a session safely.</span><span lang="uk">Покрокові посібники: як описати безпечне місце, побудувати драбину експозиції і безпечно провести сеанс.</span></p><span class="more"><span lang="en">Learn more</span><span lang="uk">Детальніше</span> →</span></a><a class="tile" href="resources.html"><h3><span lang="en">Resources</span><span lang="uk">Ресурси</span></h3><p><span lang="en">Research library on VR exposure therapy, safety and contraindications, FAQ and media.</span><span lang="uk">Бібліотека досліджень про VR-експозицію, безпека і протипоказання, питання та відповіді, медіа.</span></p><span class="more"><span lang="en">Learn more</span><span lang="uk">Детальніше</span> →</span></a></div></div></section><section class="vision"><div class="wrap"><div>
+  <div class="rule"></div><div class="eyebrow"><span lang="en">Our vision</span><span lang="uk">Наше бачення</span></div>
+  <h2><span lang="en">Where the End Becomes a New Beginning.</span><span lang="uk">Там, де кінець стає новим початком.</span></h2><div class="rule"></div>
+  <p><span lang="en">We envision a future where technology expands what’s possible in trauma care — helping more people find relief, renew their sense of self, and move forward with greater freedom.</span><span lang="uk">Ми бачимо майбутнє, де технології розширюють можливості допомоги при травмі — щоб більше людей знаходили полегшення, відновлювали відчуття себе і рухалися далі вільніше.</span></p>
+  </div><img class="bird" src="assets/phoenix-line.jpg" alt=""></div></section>
+<section class="ctaband">
   <div class="wrap">
     <div class="rule"></div>
-    <h2><span lang="en">From prototype to clinic</span><span lang="uk">Від прототипу до клініки</span></h2>
-    <div class="grid3">
-      <div class="step">
-        <span class="tag now"><span lang="en">Now</span><span lang="uk">Зараз</span></span>
-        <h3><span lang="en">Working prototype</span><span lang="uk">Робочий прототип</span></h3>
-        <p><span lang="en">Runs on Meta Quest 3S: a walkable safe room, AI-generated exposure scenes with sound, and therapist controls.</span><span lang="uk">Працює на Meta Quest 3S: безпечна кімната, якою можна ходити, сцени експозиції зі звуком, створені ШІ, і керування терапевтом.</span></p>
-      </div>
-      <div class="step">
-        <span class="tag"><span lang="en">Next</span><span lang="uk">Далі</span></span>
-        <h3><span lang="en">Walkable 3D exposure</span><span lang="uk">3D-експозиція</span></h3>
-        <p><span lang="en">3D exposure scenes the client can move through, with people and levels of intensity the therapist can adjust.</span><span lang="uk">3D-сцени експозиції, якими клієнт може рухатися, з людьми та рівнями інтенсивності, які налаштовує терапевт.</span></p>
-      </div>
-      <div class="step">
-        <span class="tag"><span lang="en">Then</span><span lang="uk">Потім</span></span>
-        <h3><span lang="en">Phone app and pilot</span><span lang="uk">Застосунок і пілот</span></h3>
-        <p><span lang="en">A phone app for the therapist to describe a place and send it to the headset, followed by pilot sessions and published results.</span><span lang="uk">Застосунок для терапевта на телефоні: описати місце й надіслати його в шолом. Потім пілотні сеанси та публікація результатів.</span></p>
-      </div>
-    </div>
+    <h2><span lang="en">Bring Fenix to your practice</span><span lang="uk">Fenix у вашій практиці</span></h2>
+    <p><span lang="en">We are inviting trauma-focused therapists, clinics and rehabilitation centres to the pilot, and grant partners who want to help it grow.</span><span lang="uk">Запрошуємо до пілоту терапевтів, клініки та реабілітаційні центри, що працюють з травмою, а також грантових партнерів, які хочуть допомогти проєкту зрости.</span></p>
+    <a class="btn primary" href="about.html#contact"><span lang="en">Join the pilot</span><span lang="uk">Долучитися до пілоту</span> <span aria-hidden="true">→</span></a>
   </div>
 </section>
-
-<section class="founder" id="founder" style="border-top:1px solid var(--line)">
-  <div class="wrap">
-    <img src="assets/emblem.png" alt="">
-    <div>
-      <div class="eyebrow" style="margin-bottom:14px"><span lang="en">Founder</span><span lang="uk">Засновниця</span></div>
-      <h2>Daria Handkammer</h2>
-      <div class="role"><span lang="en">Psychiatrist-psychotherapist</span><span lang="uk">Лікарка-психіатр, психотерапевтка</span></div>
-      <p><span lang="en">Specialising in PTSD, complex PTSD, borderline personality disorder and trauma. Member of the American Psychiatric Association and the American Psychological Association.</span><span lang="uk">Спеціалізація: ПТСР, комплексний ПТСР, межовий розлад особистості та травма. Членкиня Американської психіатричної асоціації та Американської психологічної асоціації.</span></p>
-    </div>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="wrap">
-    <div class="rule"></div>
-    <h2><span lang="en">Interested in a pilot?</span><span lang="uk">Цікавить пілот?</span></h2>
-    <p class="intro"><span lang="en">We are looking for trauma-focused therapists and clinics to join a pilot, and for grant partners and investors who want to help bring Fenix to clinics.</span><span lang="uk">Шукаємо терапевтів і клініки, що працюють з травмою, для участі в пілоті, а також грантових партнерів та інвесторів, які хочуть допомогти привести Fenix у клініки.</span></p>
-    <span class="mail"><span lang="en">Contact details coming soon.</span><span lang="uk">Контакти з'являться найближчим часом.</span></span>
-  </div>
-</section>
-
 </main>
-
 <footer>
   <div class="wrap">
-    <span>© 2026 Fenix</span>
-    <em><span lang="en">Where the End Becomes a New Beginning</span><span lang="uk">Там, де кінець стає новим початком</span></em>
+    <div class="cols4">
+      <div><a class="brand" href="index.html" style="margin-bottom:14px"><img src="assets/emblem.png" alt="" style="width:44px"><span style="font-size:20px">FENIX</span></a>
+        <p style="max-width:32ch"><span lang="en">AI-assisted VR for clinician-led trauma therapy.</span><span lang="uk">VR з підтримкою ШІ для терапії травми під керуванням клініциста.</span></p></div>
+      <div><h4><span lang="en">Platform</span><span lang="uk">Платформа</span></h4><a href="platform.html"><span lang="en">Overview</span><span lang="uk">Огляд</span></a><a href="platform.html#modules"><span lang="en">Modules</span><span lang="uk">Модулі</span></a><a href="platform.html#roadmap"><span lang="en">Roadmap</span><span lang="uk">Дорожня карта</span></a></div>
+      <div><h4><span lang="en">Applications</span><span lang="uk">Застосування</span></h4><a href="ptsd.html"><span lang="en">PTSD &amp; complex PTSD</span><span lang="uk">ПТСР і комплексний ПТСР</span></a><a href="phobias.html"><span lang="en">Phobias &amp; anxiety</span><span lang="uk">Фобії та тривога</span></a><a href="bpd.html"><span lang="en">Borderline personality disorder</span><span lang="uk">Межовий розлад особистості</span></a><a href="safe-place.html"><span lang="en">Relaxation &amp; safe place</span><span lang="uk">Релаксація і безпечне місце</span></a></div>
+      <div><h4><span lang="en">Learn</span><span lang="uk">Навчання</span></h4><a href="tutorials.html"><span lang="en">Tutorials</span><span lang="uk">Посібники</span></a><a href="resources.html"><span lang="en">Resources</span><span lang="uk">Ресурси</span></a><a href="about.html"><span lang="en">About</span><span lang="uk">Про нас</span></a></div>
+    </div>
+    <div class="base"><span>© 2026 Fenix</span><em><span lang="en">Where the End Becomes a New Beginning</span><span lang="uk">Там, де кінець стає новим початком</span></em></div>
   </div>
 </footer>
-
 <script>
-  (function(){
-    var root=document.documentElement, saved=null;
-    try{ saved=localStorage.getItem('fenix-lang'); }catch(e){}
-    var q=new URLSearchParams(location.search).get('lang');
-    function set(l){
-      root.lang=l;
-      document.querySelectorAll('.lang button').forEach(function(b){ b.classList.toggle('on', b.dataset.set===l); });
-      try{ localStorage.setItem('fenix-lang', l); }catch(e){}
-    }
-    set(q==='uk'||q==='ua' ? 'uk' : q==='en' ? 'en' : (saved || ((navigator.language||'').slice(0,2)==='uk' ? 'uk' : 'en')));
-    document.querySelectorAll('.lang button').forEach(function(b){ b.addEventListener('click', function(){ set(b.dataset.set); }); });
-  })();
+(function(){
+  var root=document.documentElement, saved=null;
+  try{ saved=localStorage.getItem('fenix-lang'); }catch(e){}
+  var q=new URLSearchParams(location.search).get('lang');
+  function set(l){
+    root.lang=l;
+    document.querySelectorAll('.lang button').forEach(function(b){ b.classList.toggle('on', b.dataset.set===l); });
+    try{ localStorage.setItem('fenix-lang', l); }catch(e){}
+  }
+  set(q==='uk'||q==='ua' ? 'uk' : q==='en' ? 'en' : (saved || ((navigator.language||'').slice(0,2)==='uk' ? 'uk' : 'en')));
+  document.querySelectorAll('.lang button').forEach(function(b){ b.addEventListener('click', function(){ set(b.dataset.set); }); });
+  var h=document.querySelector('header'), bu=document.querySelector('.burger');
+  bu.addEventListener('click', function(){ h.classList.toggle('open'); });
+  document.querySelectorAll('nav .links a').forEach(function(a){ a.addEventListener('click', function(){ h.classList.remove('open'); }); });
+})();
 </script>
 </body>
 </html>
